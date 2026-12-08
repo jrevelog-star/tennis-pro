@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Tennis Pro: academia de tenis para todos los niveles. Aprende, entrena y supera tus límites.">
+  <title>Tennis Pro | Academia de Tenis</title>
+  <style>
+    :root{--green:#123d32;--lime:#d7f36a;--cream:#f6f5ef;--ink:#17231f;--muted:#66736d}
+    *{box-sizing:border-box;margin:0;padding:0}
+    html{scroll-behavior:smooth}
+    body{font-family:Arial,Helvetica,sans-serif;background:var(--cream);color:var(--ink);line-height:1.6}
+    a{text-decoration:none;color:inherit}
+    .topbar{background:var(--green);color:white;padding:14px 7%;display:flex;align-items:center;justify-content:space-between;gap:20px;position:sticky;top:0;z-index:5}
+    .logo{font-weight:900;letter-spacing:1.5px;font-size:1.25rem}.logo span{color:var(--lime)}
+    nav{display:flex;gap:25px;font-size:.9rem}nav a:hover{color:var(--lime)}
+    .hero{min-height:590px;padding:90px 8%;display:flex;align-items:center;color:white;background:linear-gradient(90deg,rgba(7,26,21,.9),rgba(7,26,21,.38)),url('https://images.unsplash.com/photo-1622279457486-62dcc4a431d6?auto=format&fit=crop&w=1800&q=85') center/cover}
+    .hero-content{max-width:650px}.eyebrow{color:var(--lime);font-weight:bold;letter-spacing:3px;text-transform:uppercase;font-size:.78rem}
+    h1{font-size:clamp(3rem,7vw,5.8rem);line-height:.98;margin:18px 0 22px;letter-spacing:-3px}
+    h1 span{color:var(--lime)}.hero p{font-size:1.08rem;max-width:520px;color:#e7eee9;margin-bottom:30px}
+    .btn{display:inline-block;background:var(--lime);color:var(--green);font-weight:800;padding:14px 23px;border-radius:4px}
+    .btn:hover{transform:translateY(-2px)}
+    section{padding:80px 8%}.section-tag{color:#63833b;text-transform:uppercase;font-weight:800;letter-spacing:2px;font-size:.75rem}
+    h2{font-size:clamp(2rem,4vw,3.1rem);line-height:1.1;margin:10px 0 18px;color:var(--green)}
+    .intro{max-width:650px;color:var(--muted);margin-bottom:35px}
+    .cards{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+    .card{background:white;padding:28px;border-radius:8px;border-bottom:4px solid var(--lime);box-shadow:0 8px 25px #123d3210}
+    .card .number{font-size:2rem;font-weight:900;color:#a8c64e}.card h3{margin:10px 0;color:var(--green)}
+    .dark{background:var(--green);color:white}.dark h2{color:white}.dark .intro{color:#d0ddd6}
+    .plans .card{color:var(--ink)}.plans .price{font-size:1.7rem;font-weight:900;color:var(--green);margin:14px 0}
+    .about{display:grid;grid-template-columns:1fr 1fr;gap:50px;align-items:center}
+    .about img{width:100%;height:360px;object-fit:cover;border-radius:8px}
+    .features{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:24px}
+    .features div{background:#e9eddf;padding:14px;border-radius:5px;font-weight:bold;color:var(--green)}
+    .contact{display:grid;grid-template-columns:1fr 1fr;gap:40px;align-items:start}
+    form{display:grid;gap:12px;background:white;padding:25px;border-radius:8px}
+    input,select,textarea{width:100%;padding:13px;border:1px solid #d9dfd8;border-radius:4px;font:inherit}
+    textarea{min-height:100px;resize:vertical}button{border:0;cursor:pointer;font:inherit}
+    footer{background:#0b2922;color:#d7e2dc;padding:28px 8%;display:flex;justify-content:space-between;gap:15px;flex-wrap:wrap}
+    @media(max-width:800px){nav{gap:12px;flex-wrap:wrap;justify-content:flex-end;font-size:.8rem}.cards{grid-template-columns:1fr}.about,.contact{grid-template-columns:1fr}.hero{min-height:520px;padding:70px 7%}section{padding:60px 7%}}
+    @media(max-width:520px){.topbar{align-items:flex-start;flex-direction:column}nav{justify-content:flex-start}.features{grid-template-columns:1fr}h1{letter-spacing:-1.5px}}
+  </style>
+</head>
+<body>
+  <header class="topbar">
+    <a class="logo" href="#inicio">TENNIS<span>PRO.</span></a>
+    <nav aria-label="Navegación principal">
+      <a href="#inicio">Inicio</a><a href="#disciplinas">Disciplinas</a><a href="#planes">Planes</a><a href="#nosotros">Nosotros</a><a href="#contacto">Contacto</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero" id="inicio">
+      <div class="hero-content">
+        <div class="eyebrow">Academia de tenis</div>
+        <h1>JUEGA CON<br><span>PASIÓN.</span></h1>
+        <p>Descubre tu potencial en la cancha. Entrena, mejora tu técnica y disfruta el tenis con programas diseñados para cada nivel.</p>
+        <a class="btn" href="#contacto">Comienza a entrenar</a>
+      </div>
+    </section>
+
+    <section id="disciplinas">
+      <div class="section-tag">Entrena a tu manera</div>
+      <h2>Encuentra tu juego.</h2>
+      <p class="intro">Ofrecemos espacios de aprendizaje y entrenamiento para que cada jugador avance a su propio ritmo.</p>
+      <div class="cards">
+        <article class="card"><div class="number">01</div><h3>Tenis para principiantes</h3><p>Aprende las reglas, los golpes básicos y el desplazamiento en la cancha desde cero.</p></article>
+        <article class="card"><div class="number">02</div><h3>Entrenamiento avanzado</h3><p>Perfecciona tu técnica, táctica, resistencia y preparación para competir.</p></article>
+        <article class="card"><div class="number">03</div><h3>Clases personalizadas</h3><p>Sesiones individuales enfocadas en tus objetivos, fortalezas y aspectos por mejorar.</p></article>
+      </div>
+    </section>
+
+    <section class="dark plans" id="planes">
+      <div class="section-tag">Programas de formación</div>
+      <h2>Un plan para cada jugador.</h2>
+      <p class="intro">Elige la modalidad que mejor se adapte a tus metas. Los siguientes planes son una propuesta de ejemplo y pueden ajustarse.</p>
+      <div class="cards">
+        <article class="card"><h3>Plan iniciación</h3><p>Para quienes quieren conocer el tenis y desarrollar sus primeras habilidades.</p><div class="price">Nivel básico</div><p>Fundamentos · Coordinación · Reglas</p></article>
+        <article class="card"><h3>Plan progreso</h3><p>Para jugadores que buscan fortalecer su técnica y ganar confianza.</p><div class="price">Nivel intermedio</div><p>Técnica · Estrategia · Consistencia</p></article>
+        <article class="card"><h3>Plan competencia</h3><p>Para quienes desean prepararse física y mentalmente para competir.</p><div class="price">Nivel avanzado</div><p>Táctica · Rendimiento · Preparación</p></article>
+      </div>
+    </section>
+
+    <section id="nosotros" class="about">
+      <div>
+        <div class="section-tag">Más que un deporte</div>
+        <h2>Formamos jugadores dentro y fuera de la cancha.</h2>
+        <p class="intro">En Tennis Pro creemos que el tenis desarrolla disciplina, respeto, concentración y confianza. Nuestro propósito es acompañar el proceso de cada deportista y convertir cada entrenamiento en una oportunidad para crecer.</p>
+        <div class="features"><div>✓ Disciplina y constancia</div><div>✓ Trabajo en equipo</div><div>✓ Confianza personal</div><div>✓ Hábitos saludables</div></div>
+      </div>
+      <img src="https://images.unsplash.com/photo-1595435934249-5df7ed86e1c0?auto=format&fit=crop&w=1000&q=85" alt="Jugador practicando tenis en una cancha">
+    </section>
+
+    <section id="contacto">
+      <div class="contact">
+        <div>
+          <div class="section-tag">Da el primer paso</div>
+          <h2>¿Listo para entrar a la cancha?</h2>
+          <p class="intro">Déjanos tus datos para recibir información sobre las clases, los horarios y los programas de entrenamiento.</p>
+          <p><strong>Ubicación:</strong> Agrega aquí la ciudad o sede de la academia.</p>
+          <p><strong>Correo:</strong> Agrega aquí el correo de contacto.</p>
+        </div>
+        <form onsubmit="event.preventDefault(); alert('¡Gracias por tu interés! Este formulario es una demostración. Configura un servicio de formularios para recibir respuestas.');">
+          <input type="text" placeholder="Nombre completo" required>
+          <input type="email" placeholder="Correo electrónico" required>
+          <select required><option value="">Selecciona tu nivel</option><option>Principiante</option><option>Intermedio</option><option>Avanzado</option></select>
+          <textarea placeholder="Cuéntanos qué tipo de entrenamiento buscas"></textarea>
+          <button class="btn" type="submit">Enviar solicitud</button>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer><div><strong>TENNIS PRO.</strong> · Academia de Tenis</div><div>© 2026 Tennis Pro. Proyecto académico demostrativo.</div></footer>
+</body>
+</html>
